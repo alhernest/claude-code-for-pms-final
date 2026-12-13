@@ -8,7 +8,7 @@
 ## Checks
 
 - ✓ Course folder linked to my GitHub repo
-- ✗ My repo is Public
+- ✓ My repo is Public
 - ✓ Signed in to GitHub
 - ✓ Rook wiki answers
 - ✓ Rook database answers
